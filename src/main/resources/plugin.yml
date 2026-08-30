@@ -1,0 +1,15 @@
+name: RoflPensil
+version: '${version}'
+
+main: org.domaja.roflPensil
+api-version: '26.2'
+load: POSTWORLD
+
+commands:
+  rofl:
+    description: Выдаёт волшебную палку
+    usage: /rofl
+
+permissions:
+  roflpensil.use:
+    default: op
